@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校园寻物助手</title><link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,"></head><body>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><span class="logo"><svg viewBox="0 0 36 36" fill="none" stroke="white" stroke-width="3.4" stroke-linecap="round"><circle cx="15.5" cy="15.5" r="9.7"/><path d="M23 23L30 30"/><path stroke="#ffcb68" d="M12 15l3 3 5-6"/></svg></span>校园寻物助手</a>
+<nav><a href="#home">寻物匹配</a><a href="#list">招领台账</a><a href="#lab">匹配实验室</a></nav>
+<button class="primary" id="add"><span>＋</span> 登记拾物</button>
+</div></header>
+<main class="wrap" id="view"></main>
+<footer class="wrap"><span id="storage">本机保存 · 无需联网</span><span>课程演示版 · 请勿录入真实身份信息</span></footer>
+<dialog id="modal"></dialog><div id="toast" role="status" aria-live="polite"></div>
+<script src="engine.js"></script><script src="art.js"></script><script src="app.js"></script>
+</body></html>
