@@ -1,5 +1,7 @@
 # 校园寻物助手（Web 版）
 
+在线访问：https://q334-mac.github.io/campus-finder-web/
+
 信息工程学院《人工智能》课程作品：面向校园拾物招领场景的本地检索小工具。作品是纯静态网页，无后端、无账号、无网络请求；数据只保存在当前浏览器的 `localStorage` 中。
 
 ## 功能
@@ -24,6 +26,7 @@
 
 ## 运行
 
+- 在线：https://q334-mac.github.io/campus-finder-web/
 - 本地：双击 `index.html`，或在当前目录执行：
 
 ```powershell
